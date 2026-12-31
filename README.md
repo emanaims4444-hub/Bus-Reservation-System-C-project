@@ -19,7 +19,6 @@ A colorful, menu-driven bus reservation system written in C++ using OOP, STL vec
 NOVA_BUS_LINES/
 ├── main.cpp
 ├── README.md
-├── .gitignore
 └── bookings.txt
 ```
 
